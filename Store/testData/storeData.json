@@ -1,0 +1,14 @@
+{
+    "url":"https://www.demoblaze.com/index.html",
+    "productName" : "Iphone 6 32gb",
+    "expectedURL" : "https://www.demoblaze.com/prod.html?idp_=5",
+    "dailogMessage" : "Product added",
+    "pageTitle" : "STORE",
+
+    "orderDetails":{
+        "name":"Divya",
+        "country" : "India",
+        "city" : "Pune",
+        "card" : "123456789"
+    }
+}
