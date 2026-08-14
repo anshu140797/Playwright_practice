@@ -97,3 +97,17 @@ Possible next steps for this project:
 ## Project Vision
 
 This project is expected to grow over time as a reusable Playwright learning workspace for testing different websites. New folders can be added to keep tests organized by application or feature area.
+
+## Github commands
+1. Create project locally
+        ↓
+2. Put it inside Playwright_practice/
+        ↓
+3. Create branch
+   git checkout -b project/<website>
+        ↓
+4. git add <folder>/
+        ↓
+5. git commit -m "Add <website> Playwright project"
+        ↓
+6. git push -u origin project/<website>
